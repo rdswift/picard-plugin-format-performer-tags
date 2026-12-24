@@ -1,9 +1,7 @@
-uuid = "2eb74c03-a488-4ffc-814d-20661782de95"
-name = "Format Performer Tags"
-authors = ["Bob Swift, Philipp Wolfer"]
-description = "This plugin provides options with respect to the formatting of performer tags."
 api = ['3.0']
+authors = ["Bob Swift", "Philipp Wolfer"]
 categories = ["metadata"]
+description = "This plugin provides options with respect to the formatting of performer tags."
 homepage = "https://picard-plugins-user-guides.readthedocs.io/en/latest/format_performer_tags/user_guide.html"
 license = "GPL-2.0-or-later"
 license_url = "https://www.gnu.org/licenses/gpl-2.0.html"
@@ -11,16 +9,23 @@ long_description = """
 This plugin provides options with respect to the formatting of performer tags. The format of
 the resulting tags can be customized by the settings in the options page.
 """
+name = "Format Performer Tags"
 report_bugs_to = "https://github.com/rdswift/picard-plugin-format-performer-tags/issues"
-
-[name_i18n]
-fr = "Format des balises Performer"
-zh_CN = "格式化表演者标签"
+uuid = "2eb74c03-a488-4ffc-814d-20661782de95"
+interfaces = ["qt-gui"]
 
 [description_i18n]
 fr = "Ce plugin offre des options relatives au formatage des balises d'interprète."
 zh_CN = "此插件提供有关表演者标签格式的选项。"
+sr = "Овај додатак обезбеђује опције у вези са форматирањем ознака извођача."
 
 [long_description_i18n]
-fr = "Ce plugin propose des options relatives au formatage des balises d'interprète. Le format des balises générées peut être personnalisé à l'aide des paramètres disponibles dans la page d'options."
+fr = "Ce plugin propose des options relatives au formatage des balises d'interprète. Le format des balises générées peut être personnalisé à l'aide des paramètres disponibles dans la page d'options.\n\n*Traduit à l'aide de DeepL*"
 zh_CN = "此插件提供有关表演者标签格式的选项。 结果的标签格式可以通过选项页面的设置进行自定义。"
+sr = "Овај додатак обезбеђује опције у вези са форматирањем ознака извођача. Формат  добијених ознака може да се прилагоди на страници опција подешавања.\n\n*Превео Иван Пешић*"
+
+[name_i18n]
+fr = "Format des balises Performer"
+zh_CN = "格式化表演者标签"
+sr = "Формат ознака извођача"
+
